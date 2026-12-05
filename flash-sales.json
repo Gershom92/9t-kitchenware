@@ -1,15 +1,15 @@
 {
-  "day": "2026-11-25",
-  "verifiedAt": "2026-11-25T12:00:25Z",
-  "expiresAt": "2026-11-25T12:45:25Z",
+  "day": "2026-12-05",
+  "verifiedAt": "2026-12-05T03:15:46Z",
+  "expiresAt": "2026-12-05T04:00:46Z",
   "products": [
     {
-      "id": "cmubqbkh100000agmk1h8tqle",
-      "name": "Heat-Resistant Quilted Oven Mitts Pair gloves",
-      "price": 35000,
-      "salePrice": 31500,
-      "image": "https://storage.googleapis.com/takeapp/media/cmubqb25l00000agmay4pg6tc.jpg",
-      "productUrl": "https://take.app/gershommuwanguzi92/p/cmubqbkh100000agmk1h8tqle"
+      "id": "cmubqg4c5000d0agmyt1vlf9f",
+      "name": "Digital Food & Liquid Thermometer (TP300)",
+      "price": 25000,
+      "salePrice": 22500,
+      "image": "https://storage.googleapis.com/takeapp/media/cmubqfqry00010agm3h7p7d45.jpg",
+      "productUrl": "https://take.app/gershommuwanguzi92/p/cmubqg4c5000d0agmyt1vlf9f"
     },
     {
       "id": "cmubpf0gr000b0agmwy2t3m2a",
@@ -20,25 +20,20 @@
       "productUrl": "https://take.app/gershommuwanguzi92/p/cmubpf0gr000b0agmwy2t3m2a"
     },
     {
-      "id": "cmubqg4c5000d0agmyt1vlf9f",
-      "name": "Digital Food & Liquid Thermometer (TP300)",
-      "price": 25000,
-      "salePrice": 22500,
-      "image": "https://storage.googleapis.com/takeapp/media/cmubqfqry00010agm3h7p7d45.jpg",
-      "productUrl": "https://take.app/gershommuwanguzi92/p/cmubqg4c5000d0agmyt1vlf9f"
+      "id": "cmubqbkh100000agmk1h8tqle",
+      "name": "Heat-Resistant Quilted Oven Mitts Pair gloves",
+      "price": 35000,
+      "salePrice": 31500,
+      "image": "https://storage.googleapis.com/takeapp/media/cmubqb25l00000agmay4pg6tc.jpg",
+      "productUrl": "https://take.app/gershommuwanguzi92/p/cmubqbkh100000agmk1h8tqle"
     }
   ],
   "availabilityNotice": "Subject to seller confirmation of price and stock; stock is not tracked. Extra flash discount is not automatically applied by Take.app.",
   "selectionHistory": {
-    "2026-11-24": [
-      "cmubp9ja2000009gmskv6dyko",
-      "cmubo8vzm00030agm1pf3hrny",
-      "cmubqthfj000709gmiaoler41"
-    ],
-    "2026-11-25": [
-      "cmubqbkh100000agmk1h8tqle",
+    "2026-12-05": [
+      "cmubqg4c5000d0agmyt1vlf9f",
       "cmubpf0gr000b0agmwy2t3m2a",
-      "cmubqg4c5000d0agmyt1vlf9f"
+      "cmubqbkh100000agmk1h8tqle"
     ]
   }
 }
