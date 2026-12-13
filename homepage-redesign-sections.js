@@ -132,6 +132,7 @@ const footer=`<footer class="contact" id="contact">
 </p>
 <p>Open every day, 8:00am–6:59pm, Uganda time.</p>
 <div class="links">
+<a href="buying-guides/">Kitchenware buying guides</a>
 <a href="https://wa.me/256784891092" target="_blank" rel="noopener noreferrer">WhatsApp +256 784 891 092</a>
 <a href="tel:+256784891092">Call +256 784 891 092</a>
 </div>
